@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertidor Pro Personal</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Convertidor Pro 🔄</h1>
+    <p>Convierte unidades de longitud de manera fácil y rápida</p>
+  </header>
+
+  <main>
+    <div class="conversor">
+      <label for="valor">Introduce un valor:</label>
+      <input type="number" id="valor" placeholder="Ej: 5">
+
+      <label for="unidadOrigen">Unidad de origen:</label>
+      <select id="unidadOrigen">
+        <option value="m">Metros</option>
+        <option value="km">Kilómetros</option>
+        <option value="cm">Centímetros</option>
+      </select>
+
+      <label for="unidadDestino">Unidad de destino:</label>
+      <select id="unidadDestino">
+        <option value="m">Metros</option>
+        <option value="km">Kilómetros</option>
+        <option value="cm">Centímetros</option>
+      </select>
+
+      <button onclick="convertir()">Convertir</button>
+
+      <p id="resultado"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Mi Propia Página | Proyecto Personal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
